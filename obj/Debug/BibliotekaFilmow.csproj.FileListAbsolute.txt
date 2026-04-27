@@ -1,0 +1,7 @@
+C:\Users\ar\VisualStudioProj\BibliotekaFilmow\bin\Debug\BibliotekaFilmow.exe.config
+C:\Users\ar\VisualStudioProj\BibliotekaFilmow\bin\Debug\BibliotekaFilmow.exe
+C:\Users\ar\VisualStudioProj\BibliotekaFilmow\bin\Debug\BibliotekaFilmow.pdb
+C:\Users\ar\VisualStudioProj\BibliotekaFilmow\obj\Debug\BibliotekaFilmow.csproj.AssemblyReference.cache
+C:\Users\ar\VisualStudioProj\BibliotekaFilmow\obj\Debug\BibliotekaFilmow.csproj.CoreCompileInputs.cache
+C:\Users\ar\VisualStudioProj\BibliotekaFilmow\obj\Debug\BibliotekaFilmow.exe
+C:\Users\ar\VisualStudioProj\BibliotekaFilmow\obj\Debug\BibliotekaFilmow.pdb
