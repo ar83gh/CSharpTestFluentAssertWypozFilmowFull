@@ -1,3 +1,4 @@
 <Solution>
-  <Project Path="BibliotekaFilmow.csproj" />
+  <Project Path="BibliotekaFilmow.csproj" Id="cacb4c6e-b6c1-48aa-aa45-545ef2059456" />
+  <Project Path="Test1/Test1.csproj" Id="1cbdcf5a-e6a6-46db-8a15-ff7eaa7df856" />
 </Solution>

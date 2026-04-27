@@ -8,7 +8,7 @@ using System.Xml.Serialization;
 
 namespace BibliotekaFilmow
 {
-    class Film
+    public class Film   //public na potrzeby testu
     {
 
         public string Tytul { get; private set; }
@@ -51,12 +51,44 @@ namespace BibliotekaFilmow
 
             Console.WriteLine($"Po zmianie: {Tytul} {Gatunek} {RokProdukcji}");
         }
+
+
+        // ------- Dla testów MSTest - porównywanie obiektów ---------
+
+        public override bool Equals(object obj)
+        {
+            if (obj is Film other)
+            {
+                return Tytul == other.Tytul &&
+                       Gatunek == other.Gatunek &&
+                       RokProdukcji == other.RokProdukcji &&
+                       LiczbaWypozyczen == other.LiczbaWypozyczen;
+            }
+            return false;
+        }
+
+
+        public override int GetHashCode()
+        {
+            unchecked
+            {
+                int hash = 17;
+                hash = hash * 23 + (Tytul?.GetHashCode() ?? 0);
+                hash = hash * 23 + (Gatunek?.GetHashCode() ?? 0);
+                hash = hash * 23 + RokProdukcji.GetHashCode();
+                hash = hash * 23 + LiczbaWypozyczen.GetHashCode();
+                return hash;
+            }
+        }
+        //------------------------------------------------------------------
+
+
     }
 
 
-    class WypozyczalniaFilmow
+    public class WypozyczalniaFilmow    //public dla testów
     {
-        List<Film> listaFilmow = new List<Film>();
+       List<Film> listaFilmow = new List<Film>();
 
         public void DodajFilm(string tytul, string gatunek, int rok, int wypozyczenia)
         {
@@ -66,7 +98,8 @@ namespace BibliotekaFilmow
 
         public Film ZnajdzTytul(string szukanyTytul)
         {
-            return listaFilmow.FirstOrDefault(f => f.Tytul == szukanyTytul);    //zwraca obiekt typu Film!
+
+            return listaFilmow.FirstOrDefault(f => f.Tytul == szukanyTytul);    //zwraca obiekt.Tytul typu Film!
         }
 
         public Film ZnajdzGatunek(string szukanyGatunek)
@@ -133,6 +166,20 @@ namespace BibliotekaFilmow
                 Console.WriteLine("Brak filmu");
             }
         }
+
+        //---------------------------- TEST ---------------------------- 
+        //Dla testu usuwania
+        //Test jednostkowe nie mogą odwoływać się do metod, w których wywoływane są opercje: Console., zapisu/odczytu na dysku.
+        public void Test_UsunPlik(string usuwanyFilm)
+        {
+            var f = ZnajdzTytul(usuwanyFilm);
+
+            if (f != null)
+            {
+                listaFilmow.Remove(f);
+            }
+        }
+        // ---
 
         public void PokazGatunek(string szukanyGatunek)
         {
@@ -233,6 +280,19 @@ namespace BibliotekaFilmow
                 }
             }
         }
+
+        // ---------------------------- TEST ------------- bez Console. ---------------
+        public void Test_ZapisDoPliku(string path)
+        {
+            using (StreamWriter sw = new StreamWriter(path))
+            {
+                foreach (var film in listaFilmow)
+                {
+                    sw.WriteLine($"{film.Tytul};{film.Gatunek};{film.RokProdukcji};{film.LiczbaWypozyczen}");
+                }
+            }
+        }
+        //---
 
         public void ZaczytajDane()
         {

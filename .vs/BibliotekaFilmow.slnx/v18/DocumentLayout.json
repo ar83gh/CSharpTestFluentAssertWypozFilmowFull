@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\ar\\VisualStudioProj\\BibliotekaFilmow\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{1CBDCF5A-E6A6-46DB-8A15-FF7EAA7DF856}|Test1\\Test1.csproj|c:\\users\\ar\\visualstudioproj\\bibliotekafilmow\\test1\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CBDCF5A-E6A6-46DB-8A15-FF7EAA7DF856}|Test1\\Test1.csproj|solutionrelative:test1\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{CACB4C6E-B6C1-48AA-AA45-545EF2059456}|BibliotekaFilmow.csproj|c:\\users\\ar\\visualstudioproj\\bibliotekafilmow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CACB4C6E-B6C1-48AA-AA45-545EF2059456}|BibliotekaFilmow.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -19,12 +23,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\ar\\VisualStudioProj\\BibliotekaFilmow\\Test1\\Test1.cs",
+              "RelativeDocumentMoniker": "Test1\\Test1.cs",
+              "ToolTip": "C:\\Users\\ar\\VisualStudioProj\\BibliotekaFilmow\\Test1\\Test1.cs",
+              "RelativeToolTip": "Test1\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T18:00:30.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\ar\\VisualStudioProj\\BibliotekaFilmow\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\ar\\VisualStudioProj\\BibliotekaFilmow\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAHkBAAAAAAAAAAAIwJABAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAM0BAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-26T22:12:19.645Z",
               "EditorCaption": ""
