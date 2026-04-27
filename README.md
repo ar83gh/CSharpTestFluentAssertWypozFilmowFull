@@ -2,3 +2,4 @@
 "# CSharpTestWypozFilmowFull" 
 "# CSharpTestWypozFilmowFull" 
 "# CSharpTestWypozFilmowFull" 
+"# CSharpTestFluentAssertWypozFilmowFull" 
